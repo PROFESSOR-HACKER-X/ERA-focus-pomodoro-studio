@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Focus Pomodoro Studio — ERA | CODE X</title><link rel="stylesheet" href="style.css"></head>
+<body><main class="wrap">
+<header><div class="badge">★ ERA | CODE X · PRODUCTIVITY</div><h1>Focus Pomodoro <span>Studio</span></h1>
+<p class="sub">Deep-work timer with custom focus and break lengths, task list, session stats and a gentle beep when time is up.</p></header>
+
+<section class="card timer-card">
+<div class="modes" role="tablist">
+<button class="mode active" data-mode="focus">◎ Focus</button>
+<button class="mode" data-mode="short">◐ Short Break</button>
+<button class="mode" data-mode="long">☾ Long Break</button>
+</div>
+<div class="ring-wrap">
+<svg class="ring" viewBox="0 0 220 220"><circle class="ring-bg" cx="110" cy="110" r="96"></circle>
+<circle id="ringFill" class="ring-fill" cx="110" cy="110" r="96"></circle></svg>
+<div class="ring-centre"><div id="clock">25:00</div><div id="phaseLabel">Ready to focus</div>
+<div id="cycleLabel">Cycle 1 · Session 1 of 4</div></div>
+</div>
+<div class="controls">
+<button id="startBtn" class="btn primary">▶ Start</button>
+<button id="resetBtn" class="btn">↻ Reset</button>
+<button id="skipBtn" class="btn">⇥ Skip</button>
+<label class="toggle"><input type="checkbox" id="soundToggle" checked> Sound</label>
+</div>
+<div class="settings">
+<label>Focus (min)<input type="number" id="focusMin" min="1" max="180" value="25"></label>
+<label>Short break<input type="number" id="shortMin" min="1" max="60" value="5"></label>
+<label>Long break<input type="number" id="longMin" min="1" max="90" value="15"></label>
+<label>Sessions / cycle<input type="number" id="sessionsPerCycle" min="2" max="8" value="4"></label>
+</div>
+</section>
+
+<section class="grid2">
+<div class="card">
+<h2>✓ Task List</h2>
+<div class="task-add"><input id="taskInput" type="text" placeholder="Add a task for this session…" maxlength="120">
+<button id="addTaskBtn" class="btn primary">+ Add</button></div>
+<ul id="taskList" class="tasks"></ul>
+<p id="taskEmpty" class="muted">No tasks yet — add your first one above.</p>
+</div>
+<div class="card">
+<h2>★ Session Stats</h2>
+<div class="stats">
+<div class="stat"><label>Focus sessions</label><strong id="statSessions">0</strong></div>
+<div class="stat"><label>Focus minutes</label><strong id="statMinutes">0</strong></div>
+<div class="stat"><label>Tasks done</label><strong id="statTasks">0</strong></div>
+<div class="stat"><label>Cycles done</label><strong id="statCycles">0</strong></div>
+</div>
+<button id="clearStatsBtn" class="btn danger">Clear stats</button>
+</div>
+</section>
+
+<footer><p>DEVELOPER : PROFESSOR | PARI</p><p>TEAM : ERA | FAMILY</p>
+<a class="join" href="https://whatsapp.com/channel/0029VbBGjOwHLHQS9vUIIl27" target="_blank" rel="noopener">★ Join WhatsApp Channel</a></footer>
+</main><script src="script.js"></script></body></html>
